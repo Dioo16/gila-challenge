@@ -1,0 +1,21 @@
+app:
+  env: production
+  http_addr: ":8080"
+  frontend_base_url: "https://marketforge.example"
+  public_base_url: "https://api.marketforge.example"
+
+mongodb:
+  uri: "mongodb://REPLACE_ME:REPLACE_ME@mongo-prod:27017/?authSource=admin"
+  database: "ecommerce"
+
+auth:
+  jwt_secret: "REPLACE_WITH_LONG_RANDOM_PRODUCTION_SECRET"
+  token_ttl: "8h"
+  firebase_project_id: "testegila"
+
+payment:
+  provider: "fake"
+  reservation_ttl: "30m"
+  stripe_secret_key: ""
+  stripe_webhook_secret: ""
+  stripe_publishable_key: ""

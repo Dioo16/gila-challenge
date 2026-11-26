@@ -1,0 +1,21 @@
+app:
+  env: development
+  http_addr: ":8080"
+  frontend_base_url: "http://localhost:5173"
+  public_base_url: "http://localhost:8080"
+
+mongodb:
+  uri: "mongodb://mongo:27017"
+  database: "ecommerce"
+
+auth:
+  jwt_secret: "dev-only-change-me-please-32chars"
+  token_ttl: "24h"
+  firebase_project_id: "testegila"
+
+payment:
+  provider: "fake"
+  reservation_ttl: "30m"
+  stripe_secret_key: ""
+  stripe_webhook_secret: ""
+  stripe_publishable_key: ""

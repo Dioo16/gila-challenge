@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BACKEND_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$BACKEND_DIR"
+
+echo "[backend pre-commit] gofmt"
+unformatted="$(gofmt -l .)"
+if [[ -n "$unformatted" ]]; then
+  echo "$unformatted"
+  echo "gofmt: format the files above with gofmt -w ."
+  exit 1
+fi
+
+echo "[backend pre-commit] architecture"
+bash .githooks/check-architecture.sh
+
+if command -v golangci-lint >/dev/null 2>&1; then
+  echo "[backend pre-commit] golangci-lint"
+  golangci-lint run ./...
+else
+  echo "[backend pre-commit] go vet"
+  go vet ./...
+fi
+
+echo "[backend pre-commit] unit tests"
+go test ./internal/... ./cmd/api/route
+
+ROOT_DIR="$(cd "$BACKEND_DIR/.." && pwd)"
+bash "$ROOT_DIR/frontend/.githooks/pre-commit"
+echo "[backend pre-commit] ok"

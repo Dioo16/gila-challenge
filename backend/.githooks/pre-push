@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BACKEND_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$BACKEND_DIR"
+
+if [[ -z "${TEST_MONGO_URI:-}" ]]; then
+  echo "[backend pre-push] TEST_MONGO_URI is required so BDD and repository tests actually run"
+  exit 1
+fi
+
+echo "[backend pre-push] all packages"
+go test ./... -count=1
+
+echo "[backend pre-push] race detector"
+go test -race ./... -count=1
+
+ROOT_DIR="$(cd "$BACKEND_DIR/.." && pwd)"
+bash "$ROOT_DIR/frontend/.githooks/pre-push"
+echo "[backend pre-push] ok"

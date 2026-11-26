@@ -1,0 +1,21 @@
+app:
+  env: staging
+  http_addr: ":8080"
+  frontend_base_url: "https://staging.marketforge.example"
+  public_base_url: "https://api.staging.marketforge.example"
+
+mongodb:
+  uri: "mongodb://REPLACE_USER:REPLACE_PASSWORD@mongo-staging:27017/?authSource=admin"
+  database: "ecommerce_staging"
+
+auth:
+  jwt_secret: "REPLACE_WITH_STAGING_JWT_SECRET_32+"
+  token_ttl: "12h"
+  firebase_project_id: "testegila"
+
+payment:
+  provider: "fake"
+  reservation_ttl: "30m"
+  stripe_secret_key: ""
+  stripe_webhook_secret: ""
+  stripe_publishable_key: ""
