@@ -1,0 +1,10 @@
+.git
+.gitignore
+**/node_modules
+frontend/dist
+backend/bin
+*.md
+.env
+.cursor
+agent-tools
+**/__pycache__

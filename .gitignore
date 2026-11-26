@@ -1,0 +1,15 @@
+.env
+node_modules/
+frontend/dist/
+backend/bin/
+__pycache__/
+*.pyc
+*.exe
+*.log
+.DS_Store
+pgdata/
+mongodata/
+.idea/
+.vscode/
+environment/local.yml
+environment/*secrets*.yml
