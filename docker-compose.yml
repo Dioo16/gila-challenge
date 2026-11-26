@@ -1,0 +1,57 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  import:
+    image: python:3.12-alpine
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - ./scripts/import_csv.py:/import/import_csv.py:ro
+      - ./data:/import/data:ro
+    restart: "no"
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        pip install --disable-pip-version-check -q pymongo &&
+        python /import/import_csv.py "/import/data/Code Challenge E-Commerce.csv" --mongo-uri mongodb://mongo:27017 --database ecommerce
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      APP_ENV: development.docker
+      PAYMENT_PROVIDER: stripe
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY}
+    ports:
+      - "8080:8080"
+    depends_on:
+      mongo:
+        condition: service_healthy
+      import:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080}
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  mongodata:
