@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+FRONT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$FRONT_DIR"
+
+if ! command -v npm >/dev/null 2>&1; then
+  echo "[frontend pre-push] npm is required"
+  exit 1
+fi
+
+if [[ ! -d node_modules ]]; then
+  echo "[frontend pre-push] dependencies are missing. Run npm install in frontend/"
+  exit 1
+fi
+
+echo "[frontend pre-push] tests"
+npm test
+
+echo "[frontend pre-push] production build"
+npm run build
+
+echo "[frontend pre-push] ok"

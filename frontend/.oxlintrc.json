@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc", "vitest"],
+  "ignorePatterns": ["dist", "coverage", "node_modules"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }],
+    "eqeqeq": "error",
+    "no-debugger": "error",
+    "no-console": "error",
+    "typescript/no-explicit-any": "error",
+    "vitest/no-focused-tests": "error",
+    "vitest/no-disabled-tests": "error",
+    "vitest/no-commented-out-tests": "error",
+    "vitest/no-identical-title": "error"
+  },
+  "overrides": [
+    {
+      "files": ["src/bdd/**"],
+      "rules": {
+        "vitest/no-standalone-expect": "off"
+      }
+    }
+  ]
+}
