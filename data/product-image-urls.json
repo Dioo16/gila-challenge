@@ -1,0 +1,785 @@
+{
+  "RS-001": {
+    "sku": "RS-001",
+    "name": "Running Shoes",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Asics_Gel-Cumulus_22.jpg/960px-Asics_Gel-Cumulus_22.jpg",
+    "title": "File:Asics Gel-Cumulus 22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAsics_Gel-Cumulus_22.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević"
+  },
+  "CB-010": {
+    "sku": "CB-010",
+    "name": "Organic Coffee Beans",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Aceh%27s_organic_coffee_beans_%284874404035%29.jpg/960px-Aceh%27s_organic_coffee_beans_%284874404035%29.jpg",
+    "title": "File:Aceh's organic coffee beans (4874404035).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAceh%27s_organic_coffee_beans_%284874404035%29.jpg",
+    "license": "Public domain",
+    "artist": "USAID Indonesia"
+  },
+  "WM-042": {
+    "sku": "WM-042",
+    "name": "Wireless Mouse",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_black_wireless_computer_mouse.jpg/960px-A_black_wireless_computer_mouse.jpg",
+    "title": "File:A black wireless computer mouse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_black_wireless_computer_mouse.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pixloom"
+  },
+  "LW-019": {
+    "sku": "LW-019",
+    "name": "Leather Wallet",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aarong_leather_wallet.jpg/960px-Aarong_leather_wallet.jpg",
+    "title": "File:Aarong leather wallet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAarong_leather_wallet.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Nafis Fuad Ayon"
+  },
+  "CT-005": {
+    "sku": "CT-005",
+    "name": "Camping Tent",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Campement_-_20150802_15h44_%2810723%29.jpg/960px-Campement_-_20150802_15h44_%2810723%29.jpg",
+    "title": "File:Campement - 20150802 15h44 (10723).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACampement_-_20150802_15h44_%2810723%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract."
+  },
+  "PP-012": {
+    "sku": "PP-012",
+    "name": "Protein Powder",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Chocolate_Pea_Protein_Powder.jpg/960px-Chocolate_Pea_Protein_Powder.jpg",
+    "title": "File:Chocolate Pea Protein Powder.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChocolate_Pea_Protein_Powder.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Em87128712"
+  },
+  "SG-027": {
+    "sku": "SG-027",
+    "name": "Sunglasses",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2008-07-27_Sunglasses.jpg/960px-2008-07-27_Sunglasses.jpg",
+    "title": "File:2008-07-27 Sunglasses.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2008-07-27_Sunglasses.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ildar Sagdejev (Specious)"
+  },
+  "SD-004": {
+    "sku": "SD-004",
+    "name": "Standing Desk",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dmitri_Mendeleev%27s_standing_desk.jpg/960px-Dmitri_Mendeleev%27s_standing_desk.jpg",
+    "title": "File:Dmitri Mendeleev's standing desk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADmitri_Mendeleev%27s_standing_desk.jpg",
+    "license": "CC0",
+    "artist": "Scotted400"
+  },
+  "BS-021": {
+    "sku": "BS-021",
+    "name": "Bluetooth Speaker",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg/960px-Bluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg",
+    "title": "File:Bluetooth speaker JBL Xtreme from side showing one of the bass speakers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pittigrilli"
+  },
+  "TS-041": {
+    "sku": "TS-041",
+    "name": "Cotton T-Shirt",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Man%27s_cotton_T-shirt%3B_White%2C_man%27s_size_XL%2C_short_sleeved%2C_crew_neck%3B_Printed_in_black_on_front%2C_%22LAMAR_BATHS%22%3B_white_label_in_%28ff3e4ffa-9455-47e5-8f56-571af5426102%29.jpg/960px-thumbnail.jpg",
+    "title": "File:Man's cotton T-shirt; White, man's size XL, short sleeved, crew neck; Printed in black on front, \"LAMAR BATHS\"; white label in (ff3e4ffa-9455-47e5-8f56-571af5426102).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMan%27s_cotton_T-shirt%3B_White%2C_man%27s_size_XL%2C_short_sleeved%2C_crew_neck%3B_Printed_in_black_on_front%2C_%22LAMAR_BATHS%22%3B_white_label_in_%28ff3e4ffa-9455-47e5-8f56-571af5426102%29.jpg",
+    "license": "Public domain",
+    "artist": "National Park Service Picture – Courtesy of Hot Springs National Park Archives"
+  },
+  "UC-003": {
+    "sku": "UC-003",
+    "name": "USB-C Cable",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bad_USB-C_cable.agr.jpg/960px-Bad_USB-C_cable.agr.jpg",
+    "title": "File:Bad USB-C cable.agr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABad_USB-C_cable.agr.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ArnoldReinhold"
+  },
+  "FT-013": {
+    "sku": "FT-013",
+    "name": "Fitness Tracker",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Charge_3_%28cropped%29.jpg",
+    "title": "File:Charge 3 (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACharge_3_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Vemerce"
+  },
+  "CB-038": {
+    "sku": "CB-038",
+    "name": "Cutting Board",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/11._place_vegetables_on_cutting_board.jpg/960px-11._place_vegetables_on_cutting_board.jpg",
+    "title": "File:11. place vegetables on cutting board.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A11._place_vegetables_on_cutting_board.jpg",
+    "license": "CC0",
+    "artist": "Datariumrex"
+  },
+  "BP-008": {
+    "sku": "BP-008",
+    "name": "Backpack",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_backpack_with_trekking_poles_and_shoes.jpg/960px-A_backpack_with_trekking_poles_and_shoes.jpg",
+    "title": "File:A backpack with trekking poles and shoes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_backpack_with_trekking_poles_and_shoes.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "SGrabarczuk (WMF)"
+  },
+  "CK-009": {
+    "sku": "CK-009",
+    "name": "Cookbook",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Cookbook_cover_of_Sephardi.jpg/960px-Cookbook_cover_of_Sephardi.jpg",
+    "title": "File:Cookbook cover of Sephardi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACookbook_cover_of_Sephardi.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hélène Jawhara Piñer"
+  },
+  "JR-022": {
+    "sku": "JR-022",
+    "name": "Jump Rope",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jump_Rope_Field.jpg/960px-Jump_Rope_Field.jpg",
+    "title": "File:Jump Rope Field.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AJump_Rope_Field.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Koy.angkana"
+  },
+  "EO-030": {
+    "sku": "EO-030",
+    "name": "Essential Oils Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%2215_-_ITALY_-_crema_viso_con_oli_essenziali_naturali_-_face_cream_with_essential_oil_ecobio_spignatto_fai_da_te.jpg/960px-%2215_-_ITALY_-_crema_viso_con_oli_essenziali_naturali_-_face_cream_with_essential_oil_ecobio_spignatto_fai_da_te.jpg",
+    "title": "File:\"15 - ITALY - crema viso con oli essenziali naturali - face cream with essential oil ecobio spignatto fai da te.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%2215_-_ITALY_-_crema_viso_con_oli_essenziali_naturali_-_face_cream_with_essential_oil_ecobio_spignatto_fai_da_te.jpg",
+    "license": "CC BY-SA 3.0 it",
+    "artist": "cosmesi fai da te naturale"
+  },
+  "RB-018": {
+    "sku": "RB-018",
+    "name": "Resistance Bands",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Back-flyes-with-resistance-bands-1.png",
+    "title": "File:Back-flyes-with-resistance-bands-1.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABack-flyes-with-resistance-bands-1.png",
+    "license": "CC BY-SA 3.0",
+    "artist": "Everkinetic"
+  },
+  "PLT-006": {
+    "sku": "PLT-006",
+    "name": "Plant Pot",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flower_pot_2.jpg/960px-Flower_pot_2.jpg",
+    "title": "File:Flower pot 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFlower_pot_2.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Sri Namagiri Mahalakshmi Baskaran"
+  },
+  "GH-035": {
+    "sku": "GH-035",
+    "name": "Garden Hose",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Garden_hose.jpg/960px-Garden_hose.jpg",
+    "title": "File:Garden hose.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGarden_hose.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nandhp"
+  },
+  "SC-031": {
+    "sku": "SC-031",
+    "name": "Scented Candle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Amen_scented_candle_and_mushrooms_packaging.jpg/960px-Amen_scented_candle_and_mushrooms_packaging.jpg",
+    "title": "File:Amen scented candle and mushrooms packaging.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmen_scented_candle_and_mushrooms_packaging.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lilylily1407"
+  },
+  "MP-044": {
+    "sku": "MP-044",
+    "name": "Mechanical Pencil",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mechanical_Pencils_2019.jpg/960px-Mechanical_Pencils_2019.jpg",
+    "title": "File:Mechanical Pencils 2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMechanical_Pencils_2019.jpg",
+    "license": "CC BY 2.0",
+    "artist": "J. C. Barros"
+  },
+  "HB-002": {
+    "sku": "HB-002",
+    "name": "Hiking Boots",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2018-01-01_%28212%29_McKinley_Hiking_boots.jpg/960px-2018-01-01_%28212%29_McKinley_Hiking_boots.jpg",
+    "title": "File:2018-01-01 (212) McKinley Hiking boots.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2018-01-01_%28212%29_McKinley_Hiking_boots.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "GT1976"
+  },
+  "SQL-001": {
+    "sku": "SQL-001",
+    "name": "Robert'); DROP TABLE products;--",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Board_Game_Timeline.png/960px-Board_Game_Timeline.png",
+    "title": "File:Board Game Timeline.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABoard_Game_Timeline.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mikeycdiamond"
+  },
+  "PB-016": {
+    "sku": "PB-016",
+    "name": "Portable Charger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Aukey_Portable_Battery_Charger_4_2019-05-06.jpg/960px-Aukey_Portable_Battery_Charger_4_2019-05-06.jpg",
+    "title": "File:Aukey Portable Battery Charger 4 2019-05-06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAukey_Portable_Battery_Charger_4_2019-05-06.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "FASTILY"
+  },
+  "WB-033": {
+    "sku": "WB-033",
+    "name": "Water Bottle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/A_bottle_of_cold_water_with_droplets.jpg/960px-A_bottle_of_cold_water_with_droplets.jpg",
+    "title": "File:A bottle of cold water with droplets.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_bottle_of_cold_water_with_droplets.jpg",
+    "license": "CC0",
+    "artist": "Philsacor"
+  },
+  "TM-029": {
+    "sku": "TM-029",
+    "name": "Travel Mug",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/16oz_travel_mug.jpg/960px-16oz_travel_mug.jpg",
+    "title": "File:16oz travel mug.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A16oz_travel_mug.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Corn cheese"
+  },
+  "BG-017": {
+    "sku": "BG-017",
+    "name": "Board Game",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Board_Game_Timeline.png/960px-Board_Game_Timeline.png",
+    "title": "File:Board Game Timeline.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABoard_Game_Timeline.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mikeycdiamond"
+  },
+  "DS-026": {
+    "sku": "DS-026",
+    "name": "Dumbbells Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_close-up_view_of_a_set_of_heavy_dumbbells.jpg/960px-A_close-up_view_of_a_set_of_heavy_dumbbells.jpg",
+    "title": "File:A close-up view of a set of heavy dumbbells.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_close-up_view_of_a_set_of_heavy_dumbbells.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Shixart1985"
+  },
+  "LS-040": {
+    "sku": "LS-040",
+    "name": "Laptop Stand",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dell_laptop_on_a_stand_in_a_museum.jpg/960px-Dell_laptop_on_a_stand_in_a_museum.jpg",
+    "title": "File:Dell laptop on a stand in a museum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADell_laptop_on_a_stand_in_a_museum.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Marcin Wichary"
+  },
+  "SK-007": {
+    "sku": "SK-007",
+    "name": "Skateboard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Electric_Skateboard.png/960px-Electric_Skateboard.png",
+    "title": "File:Electric Skateboard.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AElectric_Skateboard.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Topouter"
+  },
+  "FC-037": {
+    "sku": "FC-037",
+    "name": "Face Cream",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Face_Cream_-_AlterNightFest_001.jpg/960px-Face_Cream_-_AlterNightFest_001.jpg",
+    "title": "File:Face Cream - AlterNightFest 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFace_Cream_-_AlterNightFest_001.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Facecreamband"
+  },
+  "CS-020": {
+    "sku": "CS-020",
+    "name": "Chess Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/ChessStartingPosition.jpg/960px-ChessStartingPosition.jpg",
+    "title": "File:ChessStartingPosition.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AChessStartingPosition.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Bubba73 (talk),  Jud McCranie"
+  },
+  "RB-036": {
+    "sku": "RB-036",
+    "name": "Reusable Bags",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg/960px-Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg",
+    "title": "File:Beach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABeach-cleanup-reusable-bags-no-plastic-bags-by-ocean-blue-project.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ocean Blue Project, Inc."
+  },
+  "LS-039": {
+    "sku": "LS-039",
+    "name": "LED Strip Lights",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/How_to_wire_LED-strip.JPG/960px-How_to_wire_LED-strip.JPG",
+    "title": "File:How to wire LED-strip.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHow_to_wire_LED-strip.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Dmitry G"
+  },
+  "PZ-024": {
+    "sku": "PZ-024",
+    "name": "Puzzle 1000pc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Puzzle_nature.jpg/960px-Puzzle_nature.jpg",
+    "title": "File:Puzzle nature.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3APuzzle_nature.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "This Photo was taken by Miha Peče.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email pc.osx.linux@gmail.com or write on my talk page, for my information.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract."
+  },
+  "HC-043": {
+    "sku": "HC-043",
+    "name": "Hand Cream",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/DUFT_%26_DOFT_hand_creams.jpg/960px-DUFT_%26_DOFT_hand_creams.jpg",
+    "title": "File:DUFT & DOFT hand creams.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADUFT_%26_DOFT_hand_creams.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Clairechkim"
+  },
+  "WE-023": {
+    "sku": "WE-023",
+    "name": "Wireless Earbuds",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg/960px-ActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg",
+    "title": "File:ActiveSound wireless earbuds by Hykker (POJM200483).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AActiveSound_wireless_earbuds_by_Hykker_%28POJM200483%29.jpg",
+    "license": "Public domain",
+    "artist": "Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim, PL, EU"
+  },
+  "DO-011": {
+    "sku": "DO-011",
+    "name": "Desk Organizer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Drawing%2C_Design_for_Desk_Organizer_in_Plan_and_Elevation%2C_1900%E2%80%9305_%28CH_18684163%29.jpg/960px-Drawing%2C_Design_for_Desk_Organizer_in_Plan_and_Elevation%2C_1900%E2%80%9305_%28CH_18684163%29.jpg",
+    "title": "File:Drawing, Design for Desk Organizer in Plan and Elevation, 1900–05 (CH 18684163).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADrawing%2C_Design_for_Desk_Organizer_in_Plan_and_Elevation%2C_1900%E2%80%9305_%28CH_18684163%29.jpg",
+    "license": "Public domain",
+    "artist": "Unknown artistUnknown artist"
+  },
+  "MB-001": {
+    "sku": "MB-001",
+    "name": "Mystery Box",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%22Chanel_Gift_Box%22_2018%2C_Belgian_Black%2C_and_White_Carrara_Marble.jpg/960px-%22Chanel_Gift_Box%22_2018%2C_Belgian_Black%2C_and_White_Carrara_Marble.jpg",
+    "title": "File:\"Chanel Gift Box\" 2018, Belgian Black, and White Carrara Marble.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%22Chanel_Gift_Box%22_2018%2C_Belgian_Black%2C_and_White_Carrara_Marble.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Barbara Segal"
+  },
+  "NB-100": {
+    "sku": "NB-100",
+    "name": "Notebook",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cursive_Writing_on_Notebook_paper.jpg/960px-Cursive_Writing_on_Notebook_paper.jpg",
+    "title": "File:Cursive Writing on Notebook paper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACursive_Writing_on_Notebook_paper.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Vacuumfan7072"
+  },
+  "PC-001": {
+    "sku": "PC-001",
+    "name": "Phone Case",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Clear_phone_case.jpg/960px-Clear_phone_case.jpg",
+    "title": "File:Clear phone case.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AClear_phone_case.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Panamitsu"
+  },
+  "GK-088": {
+    "sku": "GK-088",
+    "name": "Gaming Keyboard",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Xbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg/960px-Xbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg",
+    "title": "File:Xbox One gamepads, gaming keyboard and mouse.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AXbox_One_gamepads%2C_gaming_keyboard_and_mouse.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jean-Marc Trappler"
+  },
+  "VC-001": {
+    "sku": "VC-001",
+    "name": "Vintage Clock",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Clock_Gallery_-_retro_obchod_v_centru_Prahy.jpg/960px-Clock_Gallery_-_retro_obchod_v_centru_Prahy.jpg",
+    "title": "File:Clock Gallery - retro obchod v centru Prahy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AClock_Gallery_-_retro_obchod_v_centru_Prahy.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Timeenought"
+  },
+  "GC-025": {
+    "sku": "GC-025",
+    "name": "Gift Card",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Apple_iTunes_gift_card_in_state_of_grave_decay.jpg/960px-Apple_iTunes_gift_card_in_state_of_grave_decay.jpg",
+    "title": "File:Apple iTunes gift card in state of grave decay.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AApple_iTunes_gift_card_in_state_of_grave_decay.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pittigrilli"
+  },
+  "CI-001": {
+    "sku": "CI-001",
+    "name": "Comma, In Product Name",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aarong_leather_wallet.jpg/960px-Aarong_leather_wallet.jpg",
+    "title": "File:Aarong leather wallet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAarong_leather_wallet.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Nafis Fuad Ayon"
+  },
+  "WL-008": {
+    "sku": "WL-008",
+    "name": "Wool Blanket",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/3_packs_of_Leader_Super_Deluxe_Wool_Blanket_20210207.jpg/960px-3_packs_of_Leader_Super_Deluxe_Wool_Blanket_20210207.jpg",
+    "title": "File:3 packs of Leader Super Deluxe Wool Blanket 20210207.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A3_packs_of_Leader_Super_Deluxe_Wool_Blanket_20210207.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Solomon203"
+  },
+  "RS-050": {
+    "sku": "RS-050",
+    "name": "Running Shoes",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Asics_Gel-Cumulus_22.jpg/960px-Asics_Gel-Cumulus_22.jpg",
+    "title": "File:Asics Gel-Cumulus 22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAsics_Gel-Cumulus_22.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević"
+  },
+  "YB-016": {
+    "sku": "YB-016",
+    "name": "Yoga Block",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cork_yoga_blocks.jpg/960px-Cork_yoga_blocks.jpg",
+    "title": "File:Cork yoga blocks.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACork_yoga_blocks.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ian Alexander"
+  },
+  "EK-003": {
+    "sku": "EK-003",
+    "name": "Electric Kettle",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Electric_kettle%2C_Ribnitz-Damgarten_%28LRM_20200521_132413-hdr%29.jpg/960px-Electric_kettle%2C_Ribnitz-Damgarten_%28LRM_20200521_132413-hdr%29.jpg",
+    "title": "File:Electric kettle, Ribnitz-Damgarten (LRM 20200521 132413-hdr).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AElectric_kettle%2C_Ribnitz-Damgarten_%28LRM_20200521_132413-hdr%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Matti Blume"
+  },
+  "QI-001": {
+    "sku": "QI-001",
+    "name": "Quote \"Inside\" Name",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ancient_Wisdom_for_Modern_Campaigns_hardcover_cover.jpg/960px-Ancient_Wisdom_for_Modern_Campaigns_hardcover_cover.jpg",
+    "title": "File:Ancient Wisdom for Modern Campaigns hardcover cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAncient_Wisdom_for_Modern_Campaigns_hardcover_cover.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Caitlin Huxley"
+  },
+  "CG-014": {
+    "sku": "CG-014",
+    "name": "Cycling Gloves",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Cycling_Gloves.jpg/960px-Cycling_Gloves.jpg",
+    "title": "File:Cycling Gloves.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACycling_Gloves.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Swastiverma"
+  },
+  "AP-002": {
+    "sku": "AP-002",
+    "name": "Air Purifier",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Air_Purifier_%28Levoit_Core_300%29_%2849317752928%29.jpg/960px-Air_Purifier_%28Levoit_Core_300%29_%2849317752928%29.jpg",
+    "title": "File:Air Purifier (Levoit Core 300) (49317752928).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAir_Purifier_%28Levoit_Core_300%29_%2849317752928%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Home Air Quality Guides"
+  },
+  "DM-012": {
+    "sku": "DM-012",
+    "name": "Desk Mat",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Asad_Rustum%27s_Desk_I.png",
+    "title": "File:Asad Rustum's Desk I.png",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAsad_Rustum%27s_Desk_I.png",
+    "license": "Public domain",
+    "artist": "Unknown Photographer"
+  },
+  "TF-007": {
+    "sku": "TF-007",
+    "name": "Thermos Flask",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ri_2014_-_Thermos_flask_-_James_Dewar_%2827%29.jpg/960px-Ri_2014_-_Thermos_flask_-_James_Dewar_%2827%29.jpg",
+    "title": "File:Ri 2014 - Thermos flask - James Dewar (27).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARi_2014_-_Thermos_flask_-_James_Dewar_%2827%29.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Vera de Kok"
+  },
+  "WA-019": {
+    "sku": "WA-019",
+    "name": "Wall Art Print",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Print%2C_The_Virgin_Sitting_by_a_Wall%2C_1514_%28CH_18096897%29.jpg/960px-Print%2C_The_Virgin_Sitting_by_a_Wall%2C_1514_%28CH_18096897%29.jpg",
+    "title": "File:Print, The Virgin Sitting by a Wall, 1514 (CH 18096897).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3APrint%2C_The_Virgin_Sitting_by_a_Wall%2C_1514_%28CH_18096897%29.jpg",
+    "license": "Public domain",
+    "artist": "Albrecht Dürer"
+  },
+  "RR-025": {
+    "sku": "RR-025",
+    "name": "Resistance Roller",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Foam_rolling.jpg/960px-Foam_rolling.jpg",
+    "title": "File:Foam rolling.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFoam_rolling.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Roger Mommaerts"
+  },
+  "BS-099": {
+    "sku": "BS-099",
+    "name": "Bluetooth Speaker",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg/960px-Bluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg",
+    "title": "File:Bluetooth speaker JBL Xtreme from side showing one of the bass speakers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABluetooth_speaker_JBL_Xtreme_from_side_showing_one_of_the_bass_speakers.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pittigrilli"
+  },
+  "KS-011": {
+    "sku": "KS-011",
+    "name": "Kitchen Scale",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/1960s_or_1970s_Stube_Laga_10_kg_kitchen_scale_made_in_Germany.jpg/960px-1960s_or_1970s_Stube_Laga_10_kg_kitchen_scale_made_in_Germany.jpg",
+    "title": "File:1960s or 1970s Stube Laga 10 kg kitchen scale made in Germany.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A1960s_or_1970s_Stube_Laga_10_kg_kitchen_scale_made_in_Germany.jpg",
+    "license": "CC BY 4.0",
+    "artist": "R. Henrik Nilsson"
+  },
+  "BT-033": {
+    "sku": "BT-033",
+    "name": "Bamboo Toothbrush",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Humble_Brush.jpg/960px-Humble_Brush.jpg",
+    "title": "File:Humble Brush.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHumble_Brush.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jeangagnon"
+  },
+  "WC-028": {
+    "sku": "WC-028",
+    "name": "Wireless Charger",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gigaset_Wireless_Fast_Charger%2C_Winschoten_%282020%29_01.jpg/960px-Gigaset_Wireless_Fast_Charger%2C_Winschoten_%282020%29_01.jpg",
+    "title": "File:Gigaset Wireless Fast Charger, Winschoten (2020) 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGigaset_Wireless_Fast_Charger%2C_Winschoten_%282020%29_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:25, 10 October 2020 (UTC)"
+  },
+  "PG-005": {
+    "sku": "PG-005",
+    "name": "Pepper Grinder",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/A_pepper_grinder.jpg/960px-A_pepper_grinder.jpg",
+    "title": "File:A pepper grinder.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_pepper_grinder.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ee nn yy"
+  },
+  "SB-020": {
+    "sku": "SB-020",
+    "name": "Soccer Ball",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Adidas_MLS_Tango_12_soccer_ball.jpg/960px-Adidas_MLS_Tango_12_soccer_ball.jpg",
+    "title": "File:Adidas MLS Tango 12 soccer ball.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAdidas_MLS_Tango_12_soccer_ball.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Empire-ants"
+  },
+  "DRM-009": {
+    "sku": "DRM-009",
+    "name": "Door Mat",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Coir_mat2.jpg/960px-Coir_mat2.jpg",
+    "title": "File:Coir mat2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACoir_mat2.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Fotokannan"
+  },
+  "PS-015": {
+    "sku": "PS-015",
+    "name": "Paint Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Art_tools_and_paint_palette_set_up_for_a_creative_session.jpg/960px-Art_tools_and_paint_palette_set_up_for_a_creative_session.jpg",
+    "title": "File:Art tools and paint palette set up for a creative session.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AArt_tools_and_paint_palette_set_up_for_a_creative_session.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Shixart1985"
+  },
+  "IR-004": {
+    "sku": "IR-004",
+    "name": "Insect Repellent",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/An_example_of_ineffective_herbal_insect_repellent.jpg",
+    "title": "File:An example of ineffective herbal insect repellent.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAn_example_of_ineffective_herbal_insect_repellent.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sgroey"
+  },
+  "BM-006": {
+    "sku": "BM-006",
+    "name": "Baby Monitor",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Baby_Monitor.jpg/960px-Baby_Monitor.jpg",
+    "title": "File:Baby Monitor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABaby_Monitor.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jorge Barrios Riquelme"
+  },
+  "HM-003": {
+    "sku": "HM-003",
+    "name": "Hammock",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Contre-jour_photograph_of_a_wooden_hut_behind_a_tree_with_a_hammock_at_sunrise_in_Si_Phan_Don_Laos.jpg/960px-Contre-jour_photograph_of_a_wooden_hut_behind_a_tree_with_a_hammock_at_sunrise_in_Si_Phan_Don_Laos.jpg",
+    "title": "File:Contre-jour photograph of a wooden hut behind a tree with a hammock at sunrise in Si Phan Don Laos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AContre-jour_photograph_of_a_wooden_hut_behind_a_tree_with_a_hammock_at_sunrise_in_Si_Phan_Don_Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Basile Morin"
+  },
+  "SS-022": {
+    "sku": "SS-022",
+    "name": "Shower Speaker",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shower_speaker.jpg",
+    "title": "File:Shower speaker.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShower_speaker.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Pure80s"
+  },
+  "SR-010": {
+    "sku": "SR-010",
+    "name": "Spice Rack",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kitchen_Wall_Spice_Rack_and_Old_Fire_Extinguisher.jpg/960px-Kitchen_Wall_Spice_Rack_and_Old_Fire_Extinguisher.jpg",
+    "title": "File:Kitchen Wall Spice Rack and Old Fire Extinguisher.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKitchen_Wall_Spice_Rack_and_Old_Fire_Extinguisher.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Infrogmation of New Orleans"
+  },
+  "NC-027": {
+    "sku": "NC-027",
+    "name": "Nail Clipper Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nail-clippers-variety.jpg/960px-Nail-clippers-variety.jpg",
+    "title": "File:Nail-clippers-variety.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANail-clippers-variety.jpg",
+    "license": "Public domain",
+    "artist": "Evan-Amos"
+  },
+  "CC-008": {
+    "sku": "CC-008",
+    "name": "Camping Chair",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Camping-Chair_001.jpg/960px-Camping-Chair_001.jpg",
+    "title": "File:Camping-Chair 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACamping-Chair_001.jpg",
+    "license": "CC0",
+    "artist": "Ocdp"
+  },
+  "UH-031": {
+    "sku": "UH-031",
+    "name": "USB Hub",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2023_Hub_USB_2.0.jpg/960px-2023_Hub_USB_2.0.jpg",
+    "title": "File:2023 Hub USB 2.0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A2023_Hub_USB_2.0.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jacek Halicki"
+  },
+  "CO-013": {
+    "sku": "CO-013",
+    "name": "Coasters Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A_beverage_coaster_with_runes_-_Getr%C3%A4nkeuntersetzer_mit_Runen.jpg/960px-A_beverage_coaster_with_runes_-_Getr%C3%A4nkeuntersetzer_mit_Runen.jpg",
+    "title": "File:A beverage coaster with runes - Getränkeuntersetzer mit Runen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_beverage_coaster_with_runes_-_Getr%C3%A4nkeuntersetzer_mit_Runen.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Runologe"
+  },
+  "DL-045": {
+    "sku": "DL-045",
+    "name": "Dog Leash",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dog_on_a_Leash%2C_Wassenaarse_Slag%2C_Netherlands-DSC02431.jpg/960px-Dog_on_a_Leash%2C_Wassenaarse_Slag%2C_Netherlands-DSC02431.jpg",
+    "title": "File:Dog on a Leash, Wassenaarse Slag, Netherlands-DSC02431.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADog_on_a_Leash%2C_Wassenaarse_Slag%2C_Netherlands-DSC02431.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Arjuno3"
+  },
+  "VD-018": {
+    "sku": "VD-018",
+    "name": "Vitamin D3",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sourcy_Vitamin_water_PET_bottle_cap%2C_Nieuwe_Pekela_%282019%29_01.jpg/960px-Sourcy_Vitamin_water_PET_bottle_cap%2C_Nieuwe_Pekela_%282019%29_01.jpg",
+    "title": "File:Sourcy Vitamin water PET bottle cap, Nieuwe Pekela (2019) 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASourcy_Vitamin_water_PET_bottle_cap%2C_Nieuwe_Pekela_%282019%29_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 09:24, 2 May 2019 (UTC)"
+  },
+  "BL-009": {
+    "sku": "BL-009",
+    "name": "Bike Light Set",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ancient_Bicycle_light_-_Varazdin.jpg/960px-Ancient_Bicycle_light_-_Varazdin.jpg",
+    "title": "File:Ancient Bicycle light - Varazdin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAncient_Bicycle_light_-_Varazdin.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Tieum512"
+  },
+  "PF-032": {
+    "sku": "PF-032",
+    "name": "Picture Frame",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Box_Picture_Frame_Cross_Section.jpg/960px-Box_Picture_Frame_Cross_Section.jpg",
+    "title": "File:Box Picture Frame Cross Section.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABox_Picture_Frame_Cross_Section.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Art Graphics"
+  },
+  "TAP-014": {
+    "sku": "TAP-014",
+    "name": "Tape Measure",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/B%26Q_Tape_Measure.jpg/960px-B%26Q_Tape_Measure.jpg",
+    "title": "File:B&Q Tape Measure.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AB%26Q_Tape_Measure.jpg",
+    "license": "CC BY 4.0",
+    "artist": "多多123"
+  },
+  "UM-006": {
+    "sku": "UM-006",
+    "name": "Umbrella",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beige_and_brown_oil-paper_umbrella_on_the_edge_of_a_wooden_house_in_Luang_Prabang_Laos.jpg/960px-Beige_and_brown_oil-paper_umbrella_on_the_edge_of_a_wooden_house_in_Luang_Prabang_Laos.jpg",
+    "title": "File:Beige and brown oil-paper umbrella on the edge of a wooden house in Luang Prabang Laos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABeige_and_brown_oil-paper_umbrella_on_the_edge_of_a_wooden_house_in_Luang_Prabang_Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Basile Morin"
+  },
+  "MPD-021": {
+    "sku": "MPD-021",
+    "name": "Mouse Pad",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caldera_International_mouse_pad.jpg/960px-Caldera_International_mouse_pad.jpg",
+    "title": "File:Caldera International mouse pad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACaldera_International_mouse_pad.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jonathan Schilling"
+  },
+  "HG-011": {
+    "sku": "HG-011",
+    "name": "Herb Garden Kit",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Geum_%C3%97_intermedium_001.jpg/960px-Geum_%C3%97_intermedium_001.jpg",
+    "title": "File:Geum × intermedium 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGeum_%C3%97_intermedium_001.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "H. Zell"
+  },
+  "PST-017": {
+    "sku": "PST-017",
+    "name": "Phone Stand",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Acrylic_mobile_phone_stands.jpeg/960px-Acrylic_mobile_phone_stands.jpeg",
+    "title": "File:Acrylic mobile phone stands.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAcrylic_mobile_phone_stands.jpeg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Havarhen"
+  },
+  "TB-028": {
+    "sku": "TB-028",
+    "name": "Tote Bag",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ESEAP_Conference_2024_tote_bag_with_contents.jpg/960px-ESEAP_Conference_2024_tote_bag_with_contents.jpg",
+    "title": "File:ESEAP Conference 2024 tote bag with contents.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AESEAP_Conference_2024_tote_bag_with_contents.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Eugene Alvin Villar (seav)"
+  },
+  "SM-034": {
+    "sku": "SM-034",
+    "name": "Sleep Mask",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sleep_mask.jpg",
+    "title": "File:Sleep mask.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASleep_mask.jpg",
+    "license": "Public domain",
+    "artist": "Hbcloud at  Wikipedia"
+  },
+  "PCL-040": {
+    "sku": "PCL-040",
+    "name": "Pencil Case",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pencil_Case.jpg/960px-Pencil_Case.jpg",
+    "title": "File:Pencil Case.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3APencil_Case.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "BilalSnackPack"
+  },
+  "PRJ-001": {
+    "sku": "PRJ-001",
+    "name": "Mini Projector",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Film_Projector_in_the_Fondation_J%C3%A9r%C3%B4me_Seydoux-Path%C3%A9_%28Digitized_Photo%29.jpg",
+    "title": "File:Film Projector in the Fondation Jérôme Seydoux-Pathé (Digitized Photo).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFilm_Projector_in_the_Fondation_J%C3%A9r%C3%B4me_Seydoux-Path%C3%A9_%28Digitized_Photo%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "DiscoA340"
+  }
+}
