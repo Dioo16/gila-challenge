@@ -29,7 +29,7 @@ Compose builds three services and runs a catalog import before the API starts:
 
 `mongo` must pass its health check before the import runs. The API starts after that import exits successfully. The API container uses `APP_ENV=development.docker`, so it connects to `mongodb://mongo:27017` and the database `ecommerce`.
 
-Compose reads `STRIPE_SECRET_KEY` from a `.env` file in the repository root and sets `PAYMENT_PROVIDER=stripe`. Copy `.env.example` to `.env` and put a Stripe test key there. `.env` is not committed. Without that key the stack still starts, and Checkout has no key to call Stripe.
+Compose reads `STRIPE_SECRET_KEY` from the `.env` file in the repository root and sets `PAYMENT_PROVIDER=stripe`. That file is part of the project, and the same test key is in `development.docker.yml`, which the API image embeds at build time. A reviewer runs `docker compose up --build` and can open Stripe Checkout. Nothing else has to be created first. It is a Stripe test key, not a live charge key.
 
 When the stack is up:
 
@@ -134,7 +134,7 @@ On the Stripe page use the test card:
 
 Submit the payment. Stripe sends the browser back to the store. Stay on that page until it stops saying "Confirming your order…" and shows the order as **paid**. That page is what tells the API the Stripe session succeeded. Closing it early leaves the order pending.
 
-No real charge is made. The key in `.env` has to be a Stripe test key.
+No real charge is made. The key already in `.env` and in `development.docker.yml` is a Stripe test key.
 
 ## Open the admin
 
@@ -211,7 +211,7 @@ Feature tests are Go (`backend/features`) and React (`frontend/src/bdd`). They d
 
 **Firebase for accounts, the API for authorization.** The storefront creates the account. The API verifies the ID token and, when that user is not already in MongoDB, recognizes them from the token. The other option was a register endpoint that hashes passwords in this API. That would duplicate Firebase and would make the reviewer depend on a second account system. `POST /api/auth/login` remains for an email and password that already exist in MongoDB. There is no guest checkout and no guest button.
 
-**Stripe in Docker, a fake provider in the default YAML.** A reviewer who puts a Stripe test key in `.env` is sent to Stripe Checkout, and the API checks that session before it marks the order paid. The other option was a fake "place order" button only. The fake provider is still in the code so tests and a run without `PAYMENT_PROVIDER=stripe` do not call Stripe. The test key stays in the local `.env` file. It is not committed, because GitHub rejects a push that contains it. The Docker YAML leaves `stripe_secret_key` empty, and Compose fills it from that file when the variable is set. Staging and production YAML files do not carry a key either.
+**Stripe in Docker, a fake provider in the default YAML.** A reviewer running Compose is sent to Stripe Checkout, and the API checks that session before it marks the order paid. The other option was a fake "place order" button only. The fake provider is still in the code so tests and a run without `PAYMENT_PROVIDER=stripe` do not call Stripe. The test key is in `.env` and in `development.docker.yml` so `docker compose up --build` works on a fresh download. Staging and production YAML files do not carry that test key.
 
 **CSV as an operations script.** The provided sheet is a one-time catalog load: sanitize text, reject bad rows, upsert by SKU. The other option was an admin upload endpoint and a file picker. That belongs in the product once an admin is operating the store every day. For this challenge the script can be re-run against the Compose database and the rejection reasons stay in the terminal.
 
@@ -243,9 +243,8 @@ Feature tests are Go (`backend/features`) and React (`frontend/src/bdd`). They d
 | File | Used for |
 |---|---|
 | `backend/internal/environment/config/development.yml` | API on the host |
-| `backend/internal/environment/config/development.docker.yml` | API container |
+| `backend/internal/environment/config/development.docker.yml` | API container, including the Stripe test key |
 | `backend/internal/environment/config/staging.yml` and `production.yml` | placeholders |
-| `.env` | local `STRIPE_SECRET_KEY` for Compose, not committed |
-| `.env.example` | the variable names, with an empty Stripe key |
+| `.env` | the same `STRIPE_SECRET_KEY` for Compose |
 
 `CONFIG_PATH` can point at another YAML file. `APP_ENV` selects the embedded file when `CONFIG_PATH` is empty.
